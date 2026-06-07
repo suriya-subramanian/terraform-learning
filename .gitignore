@@ -1,0 +1,10 @@
+# Terraform state files
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+
+# Variable files (may contain secrets)
+*.tfvars
+
+# Crash log files
+crash.log
